@@ -9,7 +9,7 @@ namespace MVC01.Controllers
         public Product GetProductById(int id)
         {
 
-            return new Product { Id = id };
+            return new Product() { Id =1,Name="Iphone 14",Price=25000 };
         }
     }
 }

@@ -9,6 +9,10 @@ namespace MVC01
             // Add services to the container.
             builder.Services.AddControllersWithViews();
 
+            //add built in razor pages
+            //builder.Services.AddRazorPages();
+            // add built in web apis services 
+           // builder.Services.AddControllers();
             var app = builder.Build();
 
             // Configure the HTTP request pipeline.
@@ -21,7 +25,8 @@ namespace MVC01
 
             app.UseHttpsRedirection();
             app.UseRouting();
-
+            // bto3 el login we register
+            app.UseAuthentication();
             app.UseAuthorization();
 
             app.MapStaticAssets();
