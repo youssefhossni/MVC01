@@ -1,3 +1,5 @@
+using MVC01.MiddleWare;
+
 namespace MVC01
 {
     public class Program
@@ -12,9 +14,19 @@ namespace MVC01
             //add built in razor pages
             //builder.Services.AddRazorPages();
             // add built in web apis services 
-           // builder.Services.AddControllers();
+            // builder.Services.AddControllers();
             var app = builder.Build();
 
+            app.UseMiddleware< RequestTimeMiddleWare>();
+         //   app.Use(async (context, next)=>
+         //   {
+         //       Console.WriteLine("Hello youssef");
+         //       await next.Invoke(context);
+         //       Console.WriteLine( "Bye Bye" );
+         //   }
+
+
+                //);
             // Configure the HTTP request pipeline.
             if (!app.Environment.IsDevelopment())
             {
