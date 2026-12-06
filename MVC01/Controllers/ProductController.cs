@@ -4,7 +4,7 @@ using System.Security.Cryptography.X509Certificates;
 
 namespace MVC01.Controllers
 {
-    [Route("[controller]/youssef/[action]")]  //Must put the name youssef
+   // [Route("[controller]/youssef/[action]")]  //Must put the name youssef
     public class ProductsController : Controller
 
     {
@@ -44,8 +44,8 @@ namespace MVC01.Controllers
                   });
         }
 
-       // [HttpGet]
-        [HttpGet("joo")] //dh b3mlha lw m5li attribute controller only attribute
+        [HttpGet]
+       // [HttpGet("joo")] //dh b3mlha lw m5li attribute controller only attribute
                 public ViewResult Index()
         {
 

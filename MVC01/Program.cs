@@ -44,7 +44,7 @@ namespace MVC01
             app.MapStaticAssets();
             app.MapControllerRoute(
                 name: "default",
-                pattern: "{controller=Home}/{action=Index}/{id?}")
+                pattern: "{controller=Home}/{action=Index}/{id:alpha:length(5)?}") //dh goz2 mn routing constraint 
                 .WithStaticAssets();
 
             app.Run();
