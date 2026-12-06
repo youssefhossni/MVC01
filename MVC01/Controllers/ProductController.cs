@@ -9,7 +9,13 @@ namespace MVC01.Controllers
 
     {
         [HttpGet]// kda kda huwa default
+        //Model binding
+        // a2dr lw tomuch param a3mlha k class we anadiha fe function
+        public IActionResult Search( string term,int page,int minPrice)
+        {
 
+            return Json(new {term,page,minPrice});
+        }
         public Product GetProductByID(int id)
         {
             return new Product() { Id = 20, Name = "Koshari", Price = 45 };
@@ -45,7 +51,7 @@ namespace MVC01.Controllers
         }
 
         [HttpGet]
-       // [HttpGet("joo")] //dh b3mlha lw m5li attribute controller only attribute
+       // [HttpGet("joo")] //dh b3mlha lw m5li attribute controller only controller
                 public ViewResult Index()
         {
 
